@@ -61,6 +61,61 @@
 Enterprise-grade AWS VPC design with secure routing, firewall integration,
 monitoring, and incident-ready architecture.
 
+## 📌 Overview
+This project demonstrates a secure, enterprise-grade AWS VPC architecture
+focused on network security, segmentation, monitoring, and incident readiness.
+
+The design reflects real-world production environments used in large organizations.
+
+---
+
+## 🏗 Architecture
+- Multi-tier VPC design
+- Public & Private subnets
+- Secure routing (IGW, NAT, route tables)
+- Firewall-based traffic inspection
+- High availability and fault tolerance
+
+---
+
+## 🔐 Security Design
+- Least privilege IAM access
+- Network segmentation
+- Controlled ingress & egress
+- Firewall rules & inspection
+- Logging and alerting
+
+---
+
+## 📊 Monitoring & Observability
+- Metrics & alerts
+- Traffic visibility
+- Incident detection
+- Integration with monitoring tools
+
+---
+
+## 🧰 Technologies Used
+- AWS VPC, EC2, IAM, CloudWatch
+- Enterprise network security concepts
+- Monitoring & alerting best practices
+
+---
+
+## 🎯 Use Case
+Suitable for:
+- Enterprise workloads
+- SaaS platforms
+- Security-sensitive environments
+
+---
+
+## 📚 What This Project Demonstrates
+- Real-world cloud networking knowledge
+- Security-first design thinking
+- Production-level architecture skills
+
+
 👉 Repo: (will be linked here)
 
 ---
