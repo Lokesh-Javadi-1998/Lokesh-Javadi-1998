@@ -52,3 +52,24 @@
 ---
 
 ⭐ I believe in building real-world systems, not just certificates.
+
+---
+
+## 🚀 Featured Projects
+
+### 🔐 AWS Secure VPC Network Architecture
+Enterprise-grade AWS VPC design with secure routing, firewall integration,
+monitoring, and incident-ready architecture.
+
+👉 Repo: (will be linked here)
+
+---
+
+### 🤖 Azure AI Engineer – Practical Projects
+Hands-on AI projects using Azure Cognitive Services, Vision, and NLP,
+focused on real-world use cases.
+
+👉 Repo: (coming soon)
+
+---
+
